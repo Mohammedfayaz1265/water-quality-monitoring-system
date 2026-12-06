@@ -89,7 +89,7 @@ This is an academic software prototype using simulated data. It is not connected
 
 ## 👨‍💻 Project Team
 
-Developed as part of an academic Software Engineering project.
+Developed as part of an academic Software Engineering project. By M. FAYAZ, M. HARSHITHA, M. SUDHEER, L. TEJA SRI, L. LEKISHA 
 
 **Project Title:** Water Quality Monitoring System
 
